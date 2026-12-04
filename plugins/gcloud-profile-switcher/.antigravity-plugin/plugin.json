@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "gcloud-profile-switcher",
+  "displayName": "gcloud Profile Switcher",
+  "version": "0.1.0",
+  "description": "Interactive config UI and MCP server to list gcloud configurations, activate profiles, launch or auto-create matching Chrome profiles, and handle gcloud OAuth + ADC automatically.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the gcloud Profile Switcher config UI",
+    "List all gcloud profiles on this machine and their mapped Chrome profiles",
+    "Activate a gcloud profile, launch its Chrome profile, and refresh OAuth if needed"
+  ],
+  "author": {
+    "name": "Martin Graham",
+    "url": "https://github.com/pmgraham"
+  },
+  "homepage": "https://github.com/pmgraham/ai-harness-plugins/tree/main/plugins/gcloud-profile-switcher",
+  "repository": "https://github.com/pmgraham/ai-harness-plugins",
+  "license": "MIT",
+  "keywords": [
+    "gcloud",
+    "gcp",
+    "google-cloud",
+    "chrome",
+    "profiles",
+    "oauth",
+    "mcp-app"
+  ]
+}
