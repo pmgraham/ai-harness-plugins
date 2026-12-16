@@ -29,6 +29,8 @@ Each folder under `plugins/<name>/` is a self-contained plugin root. Shared comp
 | :-- | :-- | :-- |
 | [`tiller`](./plugins/tiller) | Personal finance workflows and MCP connection for Tiller Money (`https://ai-tools.tillermoney.com/mcp`) | Antigravity |
 | [`gcloud-profile-switcher`](./plugins/gcloud-profile-switcher) | Interactive MCP App config UI to list/activate `gcloud` profiles, launch or create matching Chrome profiles, and auto-handle OAuth + ADC | Antigravity |
+| [`ai-constitution`](./plugins/ai-constitution) | Always-on Constitutional AI rules for safety invariants, principal hierarchy, TDD engineering canon, and evidence-first communication | Antigravity, Claude Code, Cursor |
+| [`first-principles`](./plugins/first-principles) | Operational first-principles engineering skill and reference guides for state modeling, module boundaries, Big-O bounds, concurrency, and scientific debugging | Antigravity, Claude Code, Cursor |
 
 ## Local Validation & Installation (Antigravity)
 

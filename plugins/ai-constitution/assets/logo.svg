@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Constitutional AI logo">
+  <!-- ~10% transparent margin baked in: drawable bounds within [14..114] -->
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield silhouette -->
+  <path
+    d="M64 14L22 28v32c0 27.6 17.8 47.4 42 54 24.2-6.6 42-26.4 42-54V28L64 14z"
+    fill="url(#shieldGrad)"
+    stroke="#FFFFFF"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <!-- Constitutional balance beam and central pillar -->
+  <path
+    d="M64 36v48M48 84h32M42 48h44"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Scale pans -->
+  <path
+    d="M42 48l-8 16h16l-8-16zM86 48l-8 16h16l-8-16z"
+    fill="none"
+    stroke="#E0E7FF"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <!-- Crown node -->
+  <circle cx="64" cy="36" r="4" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ai-constitution",
+  "displayName": "Constitutional AI",
+  "version": "0.1.0",
+  "description": "Always-on Constitutional AI rules establishing non-negotiable safety and grounding principles, principal hierarchy, language-agnostic engineering canon (TDD, bounded execution, defensive boundaries), and concise evidence-first communication directives.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Review this change against the Constitutional AI engineering canon",
+    "Audit my current plan for ungrounded assumptions or rationalizations",
+    "Summarize the principal hierarchy and TDD discipline active in this workspace"
+  ],
+  "author": {
+    "name": "Martin Graham",
+    "url": "https://github.com/pmgraham"
+  },
+  "homepage": "https://github.com/pmgraham/ai-harness-plugins/tree/main/plugins/ai-constitution",
+  "repository": "https://github.com/pmgraham/ai-harness-plugins",
+  "license": "MIT",
+  "keywords": [
+    "constitutional-ai",
+    "rules",
+    "guardrails",
+    "tdd",
+    "engineering-canon",
+    "safety"
+  ]
+}

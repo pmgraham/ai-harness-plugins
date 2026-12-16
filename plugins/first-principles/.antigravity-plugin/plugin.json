@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "first-principles",
+  "displayName": "First-Principles Engineering",
+  "version": "0.1.0",
+  "description": "Operational computer science and software engineering first principles for problem decomposition, data and state modeling, module design, algorithmic complexity (Big-O), concurrency, and scientific debugging.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Apply /first-principles to design the data model and module boundaries for this feature",
+    "Audit this module's time and space complexity bounds and eliminate hidden O(N^2) paths",
+    "Use /first-principles to bisect this bug and identify the first violated invariant"
+  ],
+  "author": {
+    "name": "Martin Graham",
+    "url": "https://github.com/pmgraham"
+  },
+  "homepage": "https://github.com/pmgraham/ai-harness-plugins/tree/main/plugins/first-principles",
+  "repository": "https://github.com/pmgraham/ai-harness-plugins",
+  "license": "MIT",
+  "keywords": [
+    "first-principles",
+    "software-engineering",
+    "architecture",
+    "big-o",
+    "debugging",
+    "concurrency"
+  ]
+}
