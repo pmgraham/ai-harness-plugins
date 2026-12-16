@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="First-Principles Engineering logo">
+  <!-- ~10% transparent margin baked in: drawable bounds within [14..114] -->
+  <defs>
+    <linearGradient id="prismGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <!-- Foundation hexagon / prism -->
+  <polygon
+    points="64,14 108,39 108,89 64,114 20,89 20,39"
+    fill="url(#prismGrad)"
+    stroke="#FFFFFF"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <!-- Dependency DAG edges -->
+  <path
+    d="M64 38L40 76M64 38L88 76M40 76H88M64 38V92"
+    fill="none"
+    stroke="#CCFBF1"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Topological nodes -->
+  <circle cx="64" cy="38" r="6" fill="#FFFFFF"/>
+  <circle cx="40" cy="76" r="5.5" fill="#FFFFFF"/>
+  <circle cx="88" cy="76" r="5.5" fill="#FFFFFF"/>
+  <circle cx="64" cy="92" r="5" fill="#CCFBF1"/>
+</svg>
